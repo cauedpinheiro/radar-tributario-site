@@ -1,0 +1,5 @@
+.taste-skill/
+node_modules/
+.pytest_cache/
+# os testes ficam só no vault: trazem caminhos locais e não fazem parte da página publicada
+testes/
